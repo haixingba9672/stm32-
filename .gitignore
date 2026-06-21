@@ -1,0 +1,39 @@
+# Keil MDK build output
+Objects/
+Listings/
+DebugConfig/
+
+# Keil user-specific files
+*.uvguix.*
+
+# Compiled object files
+*.o
+*.crf
+*.d
+*.dep
+*.axf
+
+# Linker
+*.lnp
+*.sct
+
+# Listing files
+*.lst
+*.map
+
+# Build log
+*.build_log.htm
+*.htm
+
+# Backup files
+*.bak
+
+# J-Link
+JLinkLog.txt
+JLink*
+
+# IDE temporary
+*.Administrator
+*.iex
+*.plg
+*.tra
